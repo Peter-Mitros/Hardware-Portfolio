@@ -20,7 +20,7 @@ Develop and design a small charm based off a customer's preference and choice in
 - * **Skills:** Parametric modeling, dimensional constraints, CAD technical drawings.
 - * **Performance:** Met all project requirements.
 
-[View Project](../Keychain-Project/)
+**[View Project](../Keychain-Project/)**
 
 ### PLTW Final 
 
