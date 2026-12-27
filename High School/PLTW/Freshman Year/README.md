@@ -21,3 +21,13 @@ Develop and design a small charm based off a customer's preference and choice in
 * **Performance:** Met all project requirements.
 
 [View Project](../Keychain-Project/)
+
+### PLTW Final 
+
+Designed and developed an interlocking 3D puzzle cube consisting of five unique pieces. The project involved brainstorming possible configurations, creating dimensioned sketches, developing CAD models in Autodesk Fusion, and testing the final design.
+
+- **Skills:** 3D modeling, CAD, engineering design process, technical drawing, prototyping, and iterative improvement.
+- **Design:** Five uniquely shaped pieces designed to interlock and assemble into a 2.5-inch cube.
+- **Documentation:** Project development, design sketches, CAD drawings, and testing results.
+
+**[View Project Summary]([GOOGLE_SLIDES_LINK](https://docs.google.com/presentation/d/17448cJVjOm362ZLPPL0t98wLk8zmvYmljr0a_Juj0s0/edit?slide=id.p#slide=id.p))**
