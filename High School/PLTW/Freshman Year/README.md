@@ -26,6 +26,8 @@ Develop and design a small charm based off a customer's preference and choice in
 
 Designed and developed an interlocking 3D puzzle cube consisting of five unique pieces. The project involved brainstorming possible configurations, creating dimensioned sketches, developing CAD models in Autodesk Fusion, and testing the final design.
 
+**[View Project](./Puzzle%20Cube%20Project.md)**
+
 - **Skills:** 3D modeling, CAD, engineering design process, technical drawing, prototyping, and iterative improvement.
 - **Design:** Five uniquely shaped pieces designed to interlock and assemble into a 2.5-inch cube.
 - **Documentation:** Project development, design sketches, CAD drawings, and testing results.
