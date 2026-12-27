@@ -30,4 +30,5 @@ Designed and developed an interlocking 3D puzzle cube consisting of five unique 
 - **Design:** Five uniquely shaped pieces designed to interlock and assemble into a 2.5-inch cube.
 - **Documentation:** Project development, design sketches, CAD drawings, and testing results.
 
-**[View Project Summary]([GOOGLE_SLIDES_LINK](https://docs.google.com/presentation/d/17448cJVjOm362ZLPPL0t98wLk8zmvYmljr0a_Juj0s0/edit?slide=id.p#slide=id.p))**
+**[View Project Summary]([GOOGLE_SLIDES_LINK](https://docs.google.com/presentation/d/17448cJVjOm362ZLPPL0t98wLk8zmvYmljr0a_Juj0s0/edit?slide=id.p#slide=id.p))** 
+
