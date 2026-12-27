@@ -1,9 +1,3 @@
-
-pjmitros@icloud.com
-12:58 PM (0 minutes ago)
-to me
-
-
 # Puzzle Cube Final Project
 
 Designed and built a five-piece interlocking puzzle cube for my PLTW Engineering final project. Each piece was modeled in Autodesk Fusion and designed to fit together to form a 2.5-inch cube.
