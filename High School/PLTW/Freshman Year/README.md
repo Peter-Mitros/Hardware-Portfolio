@@ -18,5 +18,6 @@ The objective of this particular project was to create a reliable system that so
 Develop and design a small charm based off a customer's preference and choice in Autodesk Fusion.
 
 * **Skills:** Parametric modeling, dimensional constraints, CAD technical drawings.
+* **Performance:** Met all project requirements.
 
 [View Project](../Keychain-Project/)
