@@ -29,4 +29,4 @@ Designed and developed an interlocking 3D puzzle cube consisting of five unique 
 - **Skills:** 3D modeling, CAD, engineering design process, technical drawing, prototyping, and iterative improvement.
 - **Design:** Five uniquely shaped pieces designed to interlock and assemble into a 2.5-inch cube.
 - **Documentation:** Project development, design sketches, CAD drawings, and testing results.
--  **View Final Project:** (https://docs.google.com/presentation/d/17448cJVjOm362ZLPPL0t98wLk8zmvYmljr0a_Juj0s0/edit?slide=id.p#slide=id.p)
+-  **View Final Project:** https://docs.google.com/presentation/d/17448cJVjOm362ZLPPL0t98wLk8zmvYmljr0a_Juj0s0/edit?slide=id.p#slide=id.p
